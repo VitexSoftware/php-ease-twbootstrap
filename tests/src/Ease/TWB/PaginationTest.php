@@ -46,7 +46,7 @@ class PaginationTest extends \Test\Ease\Html\UlTagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct(3, 2);
         $mock->__construct(2, 0);
     }

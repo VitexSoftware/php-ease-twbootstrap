@@ -112,7 +112,7 @@ class Modal extends \Ease\Html\DivTag
         $modalContent->addItem($this->footer);
 
         if (\is_array($this->properties)) {
-            \Ease\Shared::webPage()->addJavaScript(
+            \Ease\WebPage::singleton()->addJavaScript(
                 <<<'EOD'
  $(function ()
 {
@@ -126,7 +126,7 @@ EOD,
                 true,
             );
         } else {
-            \Ease\Shared::webPage()->addJavaScript(
+            \Ease\WebPage::singleton()->addJavaScript(
                 <<<'EOD'
  $(function ()
 {

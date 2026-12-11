@@ -28,10 +28,10 @@ class StatusMessages extends \Ease\Html\DivTag
         $properties['title'] = _('Click to hide messages');
         $properties['style'] = 'padding-top: 40px; padding-bottom: 0px;';
         parent::__construct(null, null, $properties);
-        \Ease\JQuery\Part::jQueryze();
+        \Ease\Part::jQueryze();
         $this->addJavaScript(
             '$("#StatusMessages").click(function () { $("#StatusMessages").fadeTo("slow",0.25).slideUp("slow"); });',
-            3,
+            '3',
             true,
         );
     }

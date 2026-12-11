@@ -26,7 +26,6 @@ class Navbar extends \Ease\Html\DivTag
      * Položky menu.
      */
     private \Ease\Html\UlTag $nav;
-    private string $tagType;
 
     /**
      * Položky menu přidávané vpravo.
@@ -65,7 +64,7 @@ class Navbar extends \Ease\Html\DivTag
             null,
             ['class' => 'nav navbar-nav'],
         ));
-        $this->tagType = 'nav';
+        $this->setTagType('nav');
         $pullRigt = new \Ease\Html\DivTag(
             null,
             ['class' => 'pull-right'],
@@ -108,7 +107,7 @@ class Navbar extends \Ease\Html\DivTag
             ],
         );
 
-        if (\strlen($brand)) {
+        if (!empty($brand)) {
             $nbhc['brand'] = new \Ease\Html\ATag(
                 './',
                 $brand,
@@ -141,7 +140,7 @@ class Navbar extends \Ease\Html\DivTag
      */
     public function emptyContents(): void
     {
-        $this->menuInnerContent = null;
+        $this->menuInnerContent->emptyContents();
     }
 
     /**
@@ -163,7 +162,7 @@ class Navbar extends \Ease\Html\DivTag
      */
     public function isEmpty($element = null): bool
     {
-        return !\count($this->menuInnerContent);
+        return $this->menuInnerContent->isEmpty();
     }
 
     /**

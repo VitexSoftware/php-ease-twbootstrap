@@ -40,7 +40,7 @@ class RadioButton extends \Ease\Html\DivTag
         parent::__construct(
             new \Ease\Html\LabelTag(
                 $for,
-                [new \Ease\Html\InputRadioTag($name, $value, $properties), $caption],
+                [new \Ease\Html\InputRadioTag($name, \is_scalar($value) ? (string) $value : '', $properties), $caption],
             ),
         );
     }

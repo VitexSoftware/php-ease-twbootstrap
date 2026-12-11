@@ -113,7 +113,7 @@ class Panel extends \Ease\Html\DivTag
      */
     public function finalize(): void
     {
-        if (!\count($this->body->pageParts)) {
+        if (!\count($this->getBody()->pageParts)) {
             unset($this->pageParts['body']);
         }
 

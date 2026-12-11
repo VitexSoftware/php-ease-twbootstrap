@@ -46,7 +46,7 @@ class ModalTest extends \Test\Ease\Html\DivTagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('TestName', 'TestTitle');
 
         $mock->__construct('name', 'title', 'Content', ['id' => 'modal']);

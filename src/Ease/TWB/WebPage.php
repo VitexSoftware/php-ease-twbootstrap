@@ -53,7 +53,7 @@ class WebPage extends \Ease\WebPage
      */
     public function __construct($pageTitle = null)
     {
-        parent::__construct($pageTitle);
+        parent::__construct((string) $pageTitle);
         Part::twBootstrapize();
         $this->head->addItem(
             '<meta name="viewport" content="width=device-width,initial-scale=1.0">',

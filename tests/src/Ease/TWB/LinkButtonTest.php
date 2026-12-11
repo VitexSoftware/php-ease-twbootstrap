@@ -46,7 +46,7 @@ class LinkButtonTest extends \Test\Ease\Html\ATagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('http://vitexsoftware.cz/');
     }
 

@@ -45,7 +45,7 @@ class GlyphIconTest extends \Test\Ease\Html\SpanTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('Test');
     }
 }

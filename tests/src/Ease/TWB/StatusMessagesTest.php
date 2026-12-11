@@ -35,7 +35,7 @@ EOD;
     {
         $shared = \Ease\Shared::instanced();
         $this->object = new \Ease\TWB\StatusMessages();
-        $shared->cleanMessages();
+        \Ease\Shared::$statusMessages = [];
         $shared->addStatusMessage('test');
         $shared->addStatusMessage('test', 'success');
         $shared->addStatusMessage('test', 'danger');

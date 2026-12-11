@@ -49,7 +49,7 @@ class FormGroupTest extends \Test\Ease\Html\DivTagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('Label', new \Ease\Html\InputTextTag('text'));
     }
 }

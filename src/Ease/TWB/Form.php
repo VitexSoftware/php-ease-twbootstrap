@@ -25,6 +25,10 @@ class Form extends \Ease\Html\Form
      */
     public function __construct($properties = [], $formContents = null)
     {
+        if (!\is_array($properties)) {
+            $properties = ['name' => $properties];
+        }
+
         $properties['role'] = 'form';
         parent::__construct($properties, $formContents);
         $this->addTagClass('form-horizontal');

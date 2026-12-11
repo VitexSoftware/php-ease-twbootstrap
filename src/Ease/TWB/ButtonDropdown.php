@@ -56,7 +56,7 @@ class ButtonDropdown extends \Ease\Html\DivTag
             ['class' => 'dropdown-menu', 'role' => 'menu'],
         ));
 
-        if (\count($items)) {
+        if (!empty($items)) {
             foreach ($items as $item) {
                 $this->addMenuItem($item);
             }

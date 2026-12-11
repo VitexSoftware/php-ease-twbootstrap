@@ -46,7 +46,7 @@ class PanelTest extends \Test\Ease\Html\DivTagTest
         // Get mock, without the constructor being called
         $mock = $this->getMockBuilder($classname)
             ->disableOriginalConstructor()
-            ->getMockForAbstractClass();
+            ->onlyMethods([])->getMock();
         $mock->__construct('Test');
 
         $mock->__construct(

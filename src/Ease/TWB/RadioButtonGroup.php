@@ -20,7 +20,7 @@ class RadioButtonGroup extends \Ease\Container
     /**
      * Jméno.
      */
-    public string $name = null;
+    public ?string $name = null;
 
     /**
      * Typ.
@@ -35,7 +35,7 @@ class RadioButtonGroup extends \Ease\Container
     /**
      * Předvolená hodnota.
      */
-    public string $checked = null;
+    public ?string $checked = null;
 
     /**
      * Zobrazí pole radiobuttonů.
